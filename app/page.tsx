@@ -184,6 +184,14 @@ export default function Home() {
           <br />
           バフは「今日の小さな行動」の提案です。結果は日付ごとに固定され、引き直しはできません。
         </p>
+        <p className="mt-4 text-sm">
+          <a
+            href="articles/k8-ondosa-buff.html"
+            className="font-semibold text-(--vermillion)"
+          >
+            読み物：朝7℃、昼17℃。今日のバフは「脱ぐ前に1か所」
+          </a>
+        </p>
       </footer>
     </main>
   );
